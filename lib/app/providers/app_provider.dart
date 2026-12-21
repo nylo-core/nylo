@@ -1,3 +1,4 @@
+import '/app/policies/app_screen_policy.dart';
 import '/config/storage_keys.dart';
 import '/config/toast_notification.dart';
 import '/bootstrap/decoders.dart';
@@ -20,6 +21,7 @@ class AppProvider implements NyProvider {
       loader: DesignConfig.loader,
       logo: DesignConfig.logo,
       formFieldStyle: DesignConfig.formFieldStyle,
+      screenPolicy: const AppScreenPolicy(),
       themes: appThemes,
       initialThemeId: 'light_theme',
       toastNotifications: ToastNotificationConfig.styles,
