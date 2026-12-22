@@ -649,18 +649,18 @@ packages:
     dependency: "direct main"
     description:
       name: nylo_framework
-      sha256: c8640561cec2b3737fb168d737fa600d86eee25009a2f4ca7eeda3738a0461f1
+      sha256: a862c4d61a8f6fe050376178531b5accb83e9e1e1fd34e0bd4033c6561d9f82c
       url: "https://pub.dev"
     source: hosted
-    version: "7.7.0"
+    version: "7.7.1"
   nylo_support:
     dependency: transitive
     description:
       name: nylo_support
-      sha256: "42044488ef7db2d60c3c9b56a37c0a4152a593a7150336d866b8a35f98ea8fc7"
+      sha256: "567d73fe1c688584fe481ac3bd3ef9198073eb1a2b468fe38b44072e27b00342"
       url: "https://pub.dev"
     source: hosted
-    version: "7.39.0"
+    version: "7.39.1"
   objective_c:
     dependency: transitive
     description:
